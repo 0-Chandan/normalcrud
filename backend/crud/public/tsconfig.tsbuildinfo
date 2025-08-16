@@ -1,0 +1,1 @@
+{"root":["../src/server.ts","../src/config/env.ts","../src/config/prisma.ts","../src/controller/auth.controller.ts","../src/controller/task.controller.ts","../src/rotues/auth.route.ts","../src/rotues/index.ts","../src/rotues/task.route.ts"],"version":"5.9.2"}
